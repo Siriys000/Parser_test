@@ -1,0 +1,14 @@
+# Основная логика и обход защиты
+curl_cffi
+requests
+
+# Обработка данных и экспорт в Excel
+pandas
+openpyxl
+
+# Работа с конфигурацией и переменными окружения
+python-dotenv
+
+# Дампер и диагностика (Selenium)
+selenium
+webdriver-manager
